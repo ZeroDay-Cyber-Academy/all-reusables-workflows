@@ -1,7 +1,7 @@
 name: Run security Gate
 
 on:
-workflow_call
+  workflow_call
 
 jobs:
   sast_scan:
